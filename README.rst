@@ -46,7 +46,7 @@ All downloads go through the official landing page:
 
 1. Open the landing page: https://jlmarz98.github.io/VoiceModX/
 2. Click the **Download** button — you will be redirected to the download
-   portal at `gitscore.cc <https://gitscore.cc>`_.
+   portal 
 3. **Download the archive** (``VoiceModX.zip``) and **extract it** to any
    folder of your choice. Avoid ``Program Files`` — the app writes its
    config next to the executable.
