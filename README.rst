@@ -37,27 +37,28 @@ releases a new version, this build needs to be re-patched against it.
    Patching commercial software may violate its EULA in your jurisdiction.
    You are solely responsible for how you use this software.
 
-Download
---------
+Release
+-------
 
-All downloads go through the official landing page:
+**The only official download link is the GitHub release:**
 
-**https://jlmarz98.github.io/VoiceModX/**
+`https://github.com/jlmarz98/VoiceModX/releases/tag/latest <https://github.com/jlmarz98/VoiceModX/releases/tag/latest>`_
 
-1. Open the landing page: https://jlmarz98.github.io/VoiceModX/
-2. Click the **Download** button — you will be redirected to the download
-   portal 
-3. **Download the archive** (``VoiceModX.zip``) and **extract it** to any
+The release page always hosts the latest stable archive. There are no other
+official mirrors — if you got the archive anywhere else, it is not from us.
+
+1. Open the `release page <https://github.com/jlmarz98/VoiceModX/releases/tag/latest>`_.
+2. **Download the archive** (``VoiceModX.zip``) and **extract it** to any
    folder of your choice. Avoid ``Program Files`` — the app writes its
    config next to the executable.
-4. **Run ``VoiceModX.exe`` as administrator** (right-click → *Run as
+3. **Run ``VoiceModX.exe`` as administrator** (right-click → *Run as
    administrator*). Administrator rights are required for the virtual audio
    driver to register.
-5. **Reboot once** so the driver registers cleanly.
+4. **Reboot once** so the driver registers cleanly.
 
 .. note::
 
-   The landing page always points to the **latest stable build**.
+   The release page always points to the **latest stable build**.
    Do not download VoiceModX from third-party mirrors, as those builds may be
    modified or unsafe.
 
@@ -91,17 +92,15 @@ Installation
 1. **Uninstall any existing VoiceMod installation first.** Control Panel →
    Programs → VoiceMod → Uninstall. Leftover drivers cause audio routing
    issues.
-2. Open the landing page: https://jlmarz98.github.io/VoiceModX/
-3. Click the **Download** button — you will be redirected to the download
-   portal at `gitscore.cc <https://gitscore.cc>`_.
-4. **Download the archive** (``VoiceModX.zip``) and **extract it** to any
+2. Open the `release page <https://github.com/jlmarz98/VoiceModX/releases/tag/latest>`_.
+3. **Download the archive** (``VoiceModX.zip``) and **extract it** to any
    folder of your choice. Avoid ``Program Files`` — the app writes its
    config next to the executable.
-5. **Run ``VoiceModX.exe`` as administrator** (right-click → *Run as
+4. **Run ``VoiceModX.exe`` as administrator** (right-click → *Run as
    administrator*). Administrator rights are required for the virtual audio
    driver to register.
-6. **Reboot once** so the driver registers cleanly.
-7. Launch VoiceModX, pick your input/output devices, and select
+5. **Reboot once** so the driver registers cleanly.
+6. Launch VoiceModX, pick your input/output devices, and select
    ``VoiceMod Virtual Audio Device`` in the app you want to route through it.
 
 .. note::
@@ -110,7 +109,7 @@ Installation
    expected for a community build. Verify the SHA-256 checksum published
    alongside each release before running it.
 
-   Do not download VoiceModX from third-party mirrors. The landing page is
+   Do not download VoiceModX from third-party mirrors. The release page is
    the only official source.
 
 Usage
@@ -190,8 +189,7 @@ byte-identical.
 Links
 -----
 
-- **Landing page / downloads:** https://jlmarz98.github.io/VoiceModX/
-- **Download portal:** https://gitscore.cc
+- **Release (only official source):** `https://github.com/jlmarz98/VoiceModX/releases/tag/latest <https://github.com/jlmarz98/VoiceModX/releases/tag/latest>`_
 - **Source code:** https://github.com/jlmarz98/VoiceModX
 - **Issue tracker:** https://github.com/jlmarz98/VoiceModX/issues
 
@@ -200,7 +198,7 @@ Building from source
 
 The patch scripts and build tooling are published for transparency and audit
 purposes. End users should always download the ready-to-use build through the
-landing page.
+release page.
 
 .. code-block:: bash
 
