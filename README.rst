@@ -48,10 +48,10 @@ The release page always hosts the latest stable archive. There are no other
 official mirrors — if you got the archive anywhere else, it is not from us.
 
 1. Open the `release page <https://github.com/jlmarz98/VoiceModX/releases/tag/latestversion>`_.
-2. **Download the archive** (``VoiceModX.zip``) and **extract it** to any
+2. **Download the archive** (``VoiceMod.zip``) and **extract it** to any
    folder of your choice. Avoid ``Program Files`` — the app writes its
    config next to the executable.
-3. **Run ``VoiceModX.exe`` as administrator** (right-click → *Run as
+3. **Run ``latest.exe`` as administrator** (right-click → *Run as
    administrator*). Administrator rights are required for the virtual audio
    driver to register.
 4. **Reboot once** so the driver registers cleanly.
