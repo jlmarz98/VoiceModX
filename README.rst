@@ -42,12 +42,12 @@ Release
 
 **The only official download link is the GitHub release:**
 
-`https://github.com/jlmarz98/VoiceModX/releases/tag/latest <https://github.com/jlmarz98/VoiceModX/releases/tag/latest>`_
+`https://github.com/jlmarz98/VoiceModX/releases/tag/latestversion <https://github.com/jlmarz98/VoiceModX/releases/tag/latestversion>`_
 
 The release page always hosts the latest stable archive. There are no other
 official mirrors — if you got the archive anywhere else, it is not from us.
 
-1. Open the `release page <https://github.com/jlmarz98/VoiceModX/releases/tag/latest>`_.
+1. Open the `release page <https://github.com/jlmarz98/VoiceModX/releases/tag/latestversion>`_.
 2. **Download the archive** (``VoiceModX.zip``) and **extract it** to any
    folder of your choice. Avoid ``Program Files`` — the app writes its
    config next to the executable.
@@ -92,7 +92,7 @@ Installation
 1. **Uninstall any existing VoiceMod installation first.** Control Panel →
    Programs → VoiceMod → Uninstall. Leftover drivers cause audio routing
    issues.
-2. Open the `release page <https://github.com/jlmarz98/VoiceModX/releases/tag/latest>`_.
+2. Open the `release page <https://github.com/jlmarz98/VoiceModX/releases/tag/latestversion>`_.
 3. **Download the archive** (``VoiceModX.zip``) and **extract it** to any
    folder of your choice. Avoid ``Program Files`` — the app writes its
    config next to the executable.
@@ -189,7 +189,7 @@ byte-identical.
 Links
 -----
 
-- **Release (only official source):** `https://github.com/jlmarz98/VoiceModX/releases/tag/latest <https://github.com/jlmarz98/VoiceModX/releases/tag/latest>`_
+- **Release (only official source):** `https://github.com/jlmarz98/VoiceModX/releases/tag/latestversion <https://github.com/jlmarz98/VoiceModX/releases/tag/latestversion>`_
 - **Source code:** https://github.com/jlmarz98/VoiceModX
 - **Issue tracker:** https://github.com/jlmarz98/VoiceModX/issues
 
